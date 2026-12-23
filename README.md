@@ -15,6 +15,8 @@
 ##
 ![](https://komarev.com/ghpvc/?username=hugo-onnx&color=brightgreen&style=for-the-badge)
 
+No public work. All my code prints money.
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
